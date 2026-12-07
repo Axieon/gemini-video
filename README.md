@@ -2,6 +2,8 @@
 
 A Claude Code skill that lets Claude watch video and listen to audio.
 
+Write-up, with a test clip: [Claude can't watch video. Here's the free fix.](https://x.com/aanton_usov/status/2130041349046935913)
+
 Claude can't see or hear video on its own. With this skill it sends the video to Google's Gemini
 on a free API key, gets the answer back, and keeps working with it. Once it's installed, just ask:
 
